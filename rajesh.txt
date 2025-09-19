@@ -1,0 +1,18 @@
+Devops,devops life,github,and diagrams.net
+
+1.Devops
+introduction what
+is devops?
+devops=development+operations 
+its a culture+set of practices+tools that help:
+*developers(who write code)
+*operations (who deploy/manage systems)
+= >work together,instead of working in silos
+Real-time-example:
+imagine you're building a mobile app like swiggy.
+*the developer writes code to add "track my order" feature
+*without devops:developer gives code to ops team,->they manually deploy ->bugs happen->delays.
+*with devops:code is automatically tested and deployed->customer gets updates faster&safety.
+what is git*github?
+*git=version controll system(local0
+*github=onlineplatform to store git projects.
